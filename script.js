@@ -36,7 +36,7 @@ document.querySelectorAll("#lk a").forEach(
 );
 
 
-var roles = ["Software Developer", "Generative AI Engineer", "Front-End Developer", "Prompt Engineer"], ri = 0, ci = 0, del = false, ty = $("#ty");
+var roles = ["Software Developer", "Full Stack Developer", "Gen AI Engineer", "Python Developer", "MERN Stack Developer"], ri = 0, ci = 0, del = false, ty = $("#ty");
 
 
 (function t() {
