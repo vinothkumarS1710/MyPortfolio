@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vinoth-dev-portfolio.vercel.app">🌐 Live Portfolio</a> •
+  <a href="https://vinoth-dev-portfolio.vercel.app">Portfolio</a> •
   <a href="https://github.com/vinothkumarS1710">GitHub</a> •
   <a href="https://linkedin.com/in/vinoth-fullstack">LinkedIn</a>
 </p>
@@ -44,35 +44,6 @@ I built this portfolio using HTML, CSS, and JavaScript with a focus on clean UI,
 - Contact information
 - Custom website favicon
 
-## 📂 Project Structure
-
-```text
-MyPortfolio/
-│
-├── images/
-│   └── Vinoth.jpg
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
-## 💻 Run Locally
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/vinothkumarS1710/MyPortfolio.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd MyPortfolio
-   ```
-
-3. Open `index.html` in your browser.
 
 ## 🌐 Live Demo
 
